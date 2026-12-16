@@ -1,0 +1,24 @@
+{
+  "frames_processed": 2700,
+  "input_width": 1920,
+  "input_height": 1080,
+  "source_fps": 30.0,
+  "processing_fps": 10.336240301133769,
+  "elapsed_seconds": 261.2168371998705,
+  "hardware": {
+    "system": "Windows",
+    "release": "11",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "logical_cpu_count": 12,
+    "python_version": "3.12.6",
+    "torch_version": "2.5.1+cpu",
+    "cuda_available": false,
+    "cuda_device_count": 0
+  },
+  "input": "data\\input.mp4",
+  "output": "outputs\\posture_output.mp4",
+  "predictions": "outputs\\predictions.csv",
+  "model": "models/yolo11n-pose.pt",
+  "device": "cpu"
+}

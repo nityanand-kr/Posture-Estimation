@@ -1,0 +1,8 @@
+                                     Bending             Lying down                Sitting  Squatting / Crouching               Standing                Unknown
+Actual / Predicted
+Bending                                    0                      0                      0                      0                      0                      0
+Lying down                                 0                      0                      0                      0                      0                      0
+Sitting                                    0                      0                      0                      0                      0                      0
+Squatting / Crouching                      0                      0                      0                      0                      0                      0
+Standing                                   0                      0                      2                      0                     11                      0
+Unknown                                    0                      0                      0                      0                      0                      0

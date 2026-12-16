@@ -1,0 +1,16 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+
+# Large source and synthetic media
+data/*.mp4
+data/*.wav
+
+# Model checkpoint
+models/*.pt
+
+# Temporary files
+*.tmp
